@@ -21,9 +21,9 @@ import yt_dlp
 # ⚙️ RAILWAY ENVIRONMENT VARIABLES
 # (NEVER paste your keys here — add them in Railway Variables!)
 # ==========================================
-API_ID = int(os.environ.get("API_ID", 0))
-API_HASH = os.environ.get("API_HASH", "")
-STRING_SESSION = os.environ.get("STRING_SESSION", "")
+API_ID = int(os.environ.get("API_ID", 36734674))
+API_HASH = os.environ.get("API_HASH", "818df1a4215ea58c4f9ffd91329348d2")
+STRING_SESSION = os.environ.get("STRING_SESSION", "1BVtsOMMBu0D4bU6rwZSK9LPmLBk04dxctA6hDtpVgqoRN_5jVouOTTQRA7n-aceA8DFvphCeYvFmxv34vag3eZUSO6O3NUyjCXWVs433jYsdhQW4fHlxkCTKbmex4TsIo8ee5pJKkt212EgMBE7G3ZhqxLwsGfier4LMpBuTSDHBs0MUiXBqqEi_zFWx-zxLDXYjXkSeAt9Zfg1gnsak4ZncJfD7gVcv7KcpsJ8M3Gzzg-wJAUNF5SVZCucZSdau6yeWoL2CoQFwSrVIUyll4bxqdAilNukQyAmYx3LIaU-o0kEniXN1U4NIg7vgqNdpUQYVI5mgrhHw2JoufUxD3cijjf8fNwc=")
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")  # Optional: Add in Railway Variables for .ai
 
 if not API_ID or not API_HASH or not STRING_SESSION:
