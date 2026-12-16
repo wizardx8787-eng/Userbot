@@ -66,7 +66,7 @@ RAD_MESSAGES = [
 # 🎨 CUSTOM STICKERS LIST (Saved Messages IDs)
 # Send stickers to Saved Messages, reply with .getstk, and paste IDs here
 # ==========================================
-CUSTOM_STICKERS = [
+CUSTOM_STICKERS = [19512, 19511, 19510, 19508, 19507, 19506, 19504, 19652, 19651, 19649, 19648, 19648, 19647, 19646, 19645, 19644, 19643, 19504, 19506, 19507, 19511, 19649
     # Example: 1024, 1025, 1026
 ]
 
