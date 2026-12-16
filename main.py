@@ -49,7 +49,7 @@ def sc(text: str) -> str:
 # ==========================================
 # ⚡ ULTRA-FAST SPAM SETTINGS
 # ==========================================
-SPAM_BATCH_SIZE = 25  # Sends 25 messages/stickers at once per burst
+SPAM_BATCH_SIZE = 20  # Sends 25 messages/stickers at once per burst
 
 # ==========================================
 # 📝 CUSTOM .RAD (RAID) TEXT LIST
