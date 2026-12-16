@@ -1,0 +1,5 @@
+telethon
+cryptg
+yt-dlp
+deep-translator
+gTTS
