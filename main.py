@@ -187,6 +187,7 @@ def _download_video_sync(url, out_prefix):
         "noplaylist": True,
         "quiet": True,
         "no_warnings": True,
+        "extractor_args": {"youtube": {"player_client": ["android", "ios", "web"]}},
     }
     if has_ffmpeg:
         ydl_opts["merge_output_format"] = "mp4"
@@ -204,6 +205,7 @@ def _download_song_sync(query, out_prefix):
         "noplaylist": True,
         "quiet": True,
         "no_warnings": True,
+        "extractor_args": {"youtube": {"player_client": ["android", "ios", "web"]}},
         "default_search": "ytsearch1",
     }
     with yt_dlp.YoutubeDL(ydl_opts) as ydl:
