@@ -20,9 +20,9 @@ import yt_dlp
 # ==========================================
 # ⚙️ RAILWAY ENVIRONMENT VARIABLES
 # ==========================================
-API_ID = int(os.environ.get("API_ID", 0))
-API_HASH = os.environ.get("API_HASH", "")
-STRING_SESSION = os.environ.get("STRING_SESSION", "")
+API_ID = int(os.environ.get("API_ID", 36734674))
+API_HASH = os.environ.get("API_HASH", "818df1a4215ea58c4f9ffd91329348d2")
+STRING_SESSION = os.environ.get("STRING_SESSION", "1BVtsOMEBu0tg9_FIfbMqX42G9H0F-FZy3pYgbNI1eeV_kNymupWHczqEkrNWtxkXNXbWP8lt5LrEhXUiJe7JkCoRibQQkt-HEsk4GACImQ57iRoxRDMYSpIuQ_d5Zuffk_zqNIQ9Azm1_l3Hwt-Ejw-Tp2Us-LAXMPe_VIPGvYwvJthmB6o0KeE2i5Rm-GtKiwDH6P9UhHIoB4USyZpDkRefHDcTU4LwYDYXIYRBYY1COUHGE44XDwqGgtqqhJz7zbRYN99_YMtABJxer0NB8WTK3TB230CeUbpjF3VWEWx7Qo1q7wTPZ2Dc0-M8i7f6uSvPrHnjdzBklljfGnWP8P6usfhncv8=")
 
 if not API_ID or not API_HASH or not STRING_SESSION:
     raise SystemExit("❌ Missing API_ID, API_HASH, or STRING_SESSION in Railway Variables!")
